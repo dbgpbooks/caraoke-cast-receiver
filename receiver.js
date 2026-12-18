@@ -1,5 +1,6 @@
 (function () {
   var NAMESPACE = 'urn:x-cast:com.dbgp.caraoke.jam';
+  var context = null;
 
   function setJamUrl(url) {
     if (!document.body || typeof url !== 'string') return;
@@ -9,8 +10,13 @@
   }
 
   function start() {
-    if (!window.cast || !cast.framework || !cast.framework.CastReceiverContext) return;
-    var context = cast.framework.CastReceiverContext.getInstance();
+    if (context) return true;
+    if (!window.cast || !cast.framework || !cast.framework.CastReceiverContext) return false;
+    context = cast.framework.CastReceiverContext.getInstance();
+    if (!context) {
+      context = null;
+      return false;
+    }
     context.addCustomMessageListener(NAMESPACE, function (event) {
       var data = event && event.data;
       if (data && data.type === 'jam' && typeof data.url === 'string') {
@@ -19,11 +25,12 @@
     });
     // Keep the application session alive between tracks; the jamWeb TV layout lives inside this receiver page.
     context.start({ disableIdleTimeout: true });
+    return true;
   }
 
-  if (document.readyState === 'loading') {
+  // Start immediately so media LOAD requests are answered before the (large) TV bundle finishes loading.
+  if (!start()) {
     document.addEventListener('DOMContentLoaded', start);
-  } else {
-    start();
+    window.addEventListener('load', start);
   }
 })();

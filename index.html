@@ -7,23 +7,15 @@
 <style>
 html,body{margin:0;padding:0;width:100%;height:100%;background:#0b0d12;color:#f4f6fb;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow:hidden}
 #jam-loading{display:flex;align-items:center;justify-content:center;height:100%;font-size:15px;color:#9aa4b8}
-video{opacity:0;pointer-events:none;position:absolute;inset:0;width:100%;height:100%}
+#jam-root{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%}
+video{opacity:0;pointer-events:none;position:absolute;top:0;left:0;width:100%;height:100%}
 </style>
 <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 </head>
 <body data-cast-receiver="1">
-<cast-media-player style="position:fixed;inset:0;width:100%;height:100%;opacity:0;pointer-events:none"></cast-media-player>
+<cast-media-player style="position:fixed;top:0;left:0;width:100%;height:100%;opacity:0;pointer-events:none"></cast-media-player>
 <div id="jam-loading">Loading…</div>
 <div id="jam-root" style="position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%"></div>
-<script>
-window.__castDiagErrors = [];
-window.addEventListener('error', function (e) {
-  window.__castDiagErrors.push('error: ' + (e.message || '') + ' | stack: ' + (e.error && (e.error.stack || e.error)) + ' | file: ' + e.filename + ':' + e.lineno);
-});
-window.addEventListener('unhandledrejection', function (e) {
-  window.__castDiagErrors.push('rejection: ' + (e.reason && (e.reason.stack || e.reason)) + ' | ' + e.reason);
-});
-</script>
 <script src="receiver.js"></script>
 <script>
 // Compose resources uses CacheStorage whenever window.caches exists. Some Cast receivers expose a

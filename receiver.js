@@ -22,8 +22,16 @@
       rootStyle: cs ? { position: cs.position, display: cs.display, width: cs.width, height: cs.height, top: cs.top, left: cs.left, visibility: cs.visibility } : null,
       rootChildren: root ? root.children.length : 0,
       compose: document.querySelectorAll('compose-component').length,
+      composeRect: (function () {
+        var c = document.querySelector('compose-component');
+        if (!c) return null;
+        var r = c.getBoundingClientRect();
+        return [r.x, r.y, r.width, r.height, c.children.length, c.innerHTML.length];
+      })(),
+      canvases: document.querySelectorAll('canvas').length,
       loading: !!document.getElementById('jam-loading'),
       errors: window.__castDiagErrors || [],
+      cacheApi: typeof window.caches + ':' + (window.caches ? typeof window.caches.open : 'none'),
       contextStarted: !!context
     };
   }

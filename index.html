@@ -18,10 +18,10 @@ video{opacity:0;pointer-events:none;position:absolute;inset:0;width:100%;height:
 <script>
 window.__castDiagErrors = [];
 window.addEventListener('error', function (e) {
-  window.__castDiagErrors.push('error: ' + (e.message || (e.error && (e.error.stack || e.error)) || e.error));
+  window.__castDiagErrors.push('error: ' + (e.message || '') + ' | stack: ' + (e.error && (e.error.stack || e.error)) + ' | file: ' + e.filename + ':' + e.lineno);
 });
 window.addEventListener('unhandledrejection', function (e) {
-  window.__castDiagErrors.push('rejection: ' + (e.reason && (e.reason.stack || e.reason)) || e.reason);
+  window.__castDiagErrors.push('rejection: ' + (e.reason && (e.reason.stack || e.reason)) + ' | ' + e.reason);
 });
 </script>
 <script src="receiver.js"></script>

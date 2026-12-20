@@ -1,4 +1,5 @@
 version:0
+plurals|jam_web_song_count|ONE:JTEkZCBzb25n,OTHER:JTEkZCBzb25ncw==
 string|jam_web_add_next|UGxheSBuZXh0
 string|jam_web_add_queue|QWRkIHRvIHF1ZXVl
 string|jam_web_added_by|QWRkZWQgYnkgJTEkcw==
@@ -56,6 +57,7 @@ string|jam_web_search_open|U2VhcmNoIHNvbmdz
 string|jam_web_search_playlists_empty|Tm8gcGxheWxpc3RzIGZvdW5k
 string|jam_web_search_playlists_off|VGhlIGhvc3QgaGFzIG5vdCBzaGFyZWQgYW55IHBsYXlsaXN0cw==
 string|jam_web_search_playlists_prompt|U2VhcmNoIGZvciBwbGF5bGlzdHMgdG8gYnJvd3NlIGFuZCBhZGQgc29uZ3MgZnJvbQ==
+string|jam_web_search_playlists_shared|UGxheWxpc3RzIHNoYXJlZCBieSB0aGUgaG9zdA==
 string|jam_web_search_prompt|U2VhcmNoIGZvciBzb25ncyB0byBhZGQgdG8gdGhlIEphbSBxdWV1ZQ==
 string|jam_web_search_retry|UmV0cnk=
 string|jam_web_search_tab_playlists|UGxheWxpc3Rz

@@ -2,6 +2,7 @@ version:0
 plurals|jam_web_song_count|ONE:JTEkZCBzb25n,OTHER:JTEkZCBzb25ncw==
 string|jam_web_add_next|UGxheSBuZXh0
 string|jam_web_add_queue|QWRkIHRvIHF1ZXVl
+string|jam_web_add_to_shared_playlist|QWRkIHRvIHNoYXJlZCBwbGF5bGlzdA==
 string|jam_web_added_by|QWRkZWQgYnkgJTEkcw==
 string|jam_web_app_name|Q2FyYW9rZSBKYW0=
 string|jam_web_artist_empty|Tm8gc29uZ3MgZm91bmQgZm9yIHRoaXMgYXJ0aXN0

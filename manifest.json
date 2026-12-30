@@ -3,6 +3,6 @@
   "short_name": "Caraoke Jam",
   "display": "standalone",
   "start_url": "/",
-  "background_color": "#0b0d12",
-  "theme_color": "#0b0d12"
+  "background_color": "#0a0f0f",
+  "theme_color": "#0a0f0f"
 }

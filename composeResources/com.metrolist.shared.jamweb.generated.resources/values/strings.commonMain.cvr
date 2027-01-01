@@ -1,5 +1,6 @@
 version:0
 plurals|jam_web_song_count|ONE:JTEkZCBzb25n,OTHER:JTEkZCBzb25ncw==
+string|jam_web_add_a_song|QWRkIGEgc29uZw==
 string|jam_web_add_next|UGxheSBuZXh0
 string|jam_web_add_queue|QWRkIHRvIHF1ZXVl
 string|jam_web_add_to_shared_playlist|QWRkIHRvIHNoYXJlZCBwbGF5bGlzdA==
@@ -49,6 +50,9 @@ string|jam_web_join_title|Sm9pbiB0aGUgSmFt
 string|jam_web_jump_to_top|SnVtcCB0byB0b3A=
 string|jam_web_leave_jam|TGVhdmUgSmFt
 string|jam_web_loading_lyrics|TG9hZGluZyBseXJpY3PigKY=
+string|jam_web_lyric_view_focus|Rm9jdXM=
+string|jam_web_lyric_view_karaoke|S2FyYW9rZQ==
+string|jam_web_lyric_view|THlyaWMgdmlldw==
 string|jam_web_lyrics_auto_scroll|QXV0byBzY3JvbGw=
 string|jam_web_lyrics_collapse|RXhpdCBmdWxsc2NyZWVu
 string|jam_web_lyrics_fullscreen|RnVsbHNjcmVlbiBseXJpY3M=
@@ -69,6 +73,7 @@ string|jam_web_name_label|WW91ciBuYW1l
 string|jam_web_next|TmV4dA==
 string|jam_web_no_lyrics_for_track|Tm8gbHlyaWNzIGF2YWlsYWJsZSBmb3IgdGhpcyB0cmFjaw==
 string|jam_web_no_lyrics|Tm8gbHlyaWNzIGxvYWRlZA==
+string|jam_web_no_suggestions|Tm8gc3VnZ2VzdGlvbnMgcmlnaHQgbm93
 string|jam_web_not_connected_action|Tm90IGNvbm5lY3RlZCB0byBKYW0=
 string|jam_web_nothing_playing_hint|U2VhcmNoIGFuZCBhZGQgYSBzb25nIHRvIHN0YXJ0
 string|jam_web_nothing_playing|Tm90aGluZyBwbGF5aW5n
@@ -140,6 +145,7 @@ string|jam_web_status_reconnecting|UmVjb25uZWN0aW5n4oCm
 string|jam_web_status_room_ended|SmFtIGVuZGVk
 string|jam_web_status_room_not_found|Um9vbSBub3QgZm91bmQ=
 string|jam_web_status_unauthorized|SW52YWxpZCBsaW5r
+string|jam_web_suggested|U3VnZ2VzdGVk
 string|jam_web_tab_lyrics|THlyaWNz
 string|jam_web_tab_queue|UXVldWU=
 string|jam_web_tab_search|U2VhcmNo
